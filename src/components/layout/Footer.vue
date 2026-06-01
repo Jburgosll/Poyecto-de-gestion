@@ -2,7 +2,7 @@
   <footer class="footer">
     <div class="container">
       <span class="logo">VOGUE<span class="gradient-text">&VEST</span></span>
-      <p>&copy; {{ currentYear }} Vogue & Vest. Todos los derechos reservados.</p>
+      <p>&copy; {{ currentYear }} Jean. Todos los derechos reservados.</p>
     </div>
   </footer>
 </template>
