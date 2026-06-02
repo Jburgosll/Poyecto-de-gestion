@@ -21,7 +21,7 @@
         </div>
         
         <div class="form-group">
-          <label for="email">Correo Electrónico</label>
+          <label for="email">Correo Electrónico valido</label>
           <input
             type="email"
             id="email"

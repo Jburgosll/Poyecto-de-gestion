@@ -2,7 +2,7 @@
   <section id="hero" class="hero-section">
     <div class="container reveal">
       <h1>Define tu <span class="gradient-text">estilo propio</span> hoy mismo.</h1>
-      <p>Explora nuestras colecciones exclusivas diseñadas para quienes buscan elegancia, comodidad y un toque de distinción en cada prenda.</p>
+      <p>PRUEBA GEDTION.</p>
       <a href="#features" class="btn btn-primary">Ver Colección</a>
     </div>
   </section>
