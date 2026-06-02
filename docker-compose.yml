@@ -1,0 +1,19 @@
+services:
+  poyecto-de-gestion:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VITE_API_URL: ${VITE_API_URL}
+    container_name: poyecto-de-gestion-app
+    ports:
+      - "${PORT:-3000}:80"
+    env_file:
+      - .env
+    restart: unless-stopped
+    volumes:
+      - app-logs:/var/log/nginx
+
+volumes:
+  app-logs:
+    driver: local
